@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BookMyShow - Basic</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        /* Header */
+        header {
+            background-color: #e72c30;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Search Bar */
+        .search {
+            text-align: center;
+            margin: 20px;
+        }
+
+        .search input {
+            width: 60%;
+            padding: 10px;
+            font-size: 16px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        /* Movie Section */
+        .movies {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .movie-card {
+            background: white;
+            width: 220px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-align: center;
+            padding-bottom: 15px;
+        }
+
+        .movie-card img {
+            width: 100%;
+            height: 300px;
+            border-top-left-radius: 8px;
+            border-top-right-radius: 8px;
+        }
+
+        .movie-card h3 {
+            margin: 10px 0 5px;
+        }
+
+        .movie-card p {
+            margin: 5px;
+            color: #555;
+        }
+
+        .movie-card button {
+            background-color: #e72c30;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .movie-card button:hover {
+            background-color: #c91f24;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>BookMyShow</h1>
+        <nav>
+            <a href="#">Movies</a>
+            <a href="#">Events</a>
+            <a href="#">Plays</a>
+            <a href="#">Sports</a>
+        </nav>
+    </header>
+
+    <!-- Search -->
+    <div class="search">
+        <input type="text" placeholder="Search for Movies, Events, Plays...">
+    </div>
+
+    <!-- Movies -->
+    <section class="movies">
+        <div class="movie-card">
+            <img src="https://via.placeholder.com/220x300" alt="Movie 1">
+            <h3>Movie One</h3>
+            <p>Telugu • Action</p>
+            <p>⭐ 8.5/10</p>
+            <button>Book Now</button>
+        </div>
+
+        <div class="movie-card">
+            <img src="https://via.placeholder.com/220x300" alt="Movie 2">
+            <h3>Movie Two</h3>
+            <p>Hindi • Drama</p>
+            <p>⭐ 8.0/10</p>
+            <button>Book Now</button>
+        </div>
+
+        <div class="movie-card">
+            <img src="https://via.placeholder.com/220x300" alt="Movie 3">
+            <h3>Movie Three</h3>
+            <p>English • Sci-Fi</p>
+            <p>⭐ 9.0/10</p>
+            <button>Book Now</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 BookMyShow Clone | For Learning Purpose</p>
+    </footer>
+
+</body>
+</html>
